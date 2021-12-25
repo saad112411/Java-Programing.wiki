@@ -23,7 +23,7 @@ import java.util.*;
     }
       if (count==2){
         System.out.println("prime");
-         break;
+         
     } else; {
         System.out.println("not prime");
     }
